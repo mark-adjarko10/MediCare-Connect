@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="logo 2.png"> 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+     <nav>
+<div class="website-logo">
+    <img src="logo 2.png" width="150px"> 
+</div> 
+
+<!-- <input type="checkbox" id="sideC" class="input1"> -->
+<div class="menu-bar" id="side">
+<ul>
+PATIENT DASHBOARD
+</ul>
+</div>
+
+<div class="login-register">
+  <a href="../Login/index.html"><button>Logout</button></a>
+</div>
+</nav>
+
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+  <ul>
+    <li><a href="#patient-welcome">Dashboard</a></li>
+    <li><a href="#patient-stats">Book Appointments</a></li>
+    <li><a href="#upcoming-appointment">My Appointment</a></li>
+    <li><a href="#activity-section">Messages</a></li>
+    <li><a href="#health-section">Health Tips</a></li>
+    <li><a href="#profile-section">My Profile</a></li>
+  </ul>
+</div>
+
+
+<!-- ==========================================
+        WELCOME BANNER
+=========================================== -->
+
+<section id="patient-welcome" class="patient-welcome">
+
+    <div class="welcome-content">
+
+        <span class="welcome-tag">
+            <i class="fa-solid fa-heart-pulse"></i>
+            Patient Dashboard
+        </span>
+
+        <h1>
+            Welcome back,
+            <span>John Doe 👋</span>
+        </h1>
+
+        <p>
+            We're glad to see you again. Manage your appointments,
+            view your medical records, make secure payments, and
+            stay connected with your healthcare providers—all in one place.
+        </p>
+
+        <div class="welcome-buttons">
+
+            <a href="../Appointment/index.html" class="book-btn">
+                <i class="fa-solid fa-calendar-plus"></i>
+                Book Appointment
+            </a>
+
+            <a href="../Doctors/index.html" class="doctor-btn">
+                <i class="fa-solid fa-user-doctor"></i>
+                Find a Doctor
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="welcome-image">
+
+        <img src="homepage.jpg"
+        alt="Patient Dashboard">
+
+    </div>
+
+</section>
+
+
+<!-- ==========================================
+        PATIENT STATISTICS
+=========================================== -->
+
+<section id="patient-stats" class="patient-stats">
+
+    <!-- Upcoming Appointment -->
+    <div class="patient-stat-card">
+
+        <div class="stat-icon upcoming-icon">
+            <i class="fa-solid fa-calendar-check"></i>
+        </div>
+
+        <div class="stat-content">
+
+            <h4>Upcoming Appointment</h4>
+
+            <h2>01</h2>
+
+            <p>
+                <i class="fa-solid fa-clock"></i>
+                Tomorrow • 10:30 AM
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Total Appointments -->
+
+    <div class="patient-stat-card">
+
+        <div class="stat-icon appointment-icon">
+            <i class="fa-solid fa-notes-medical"></i>
+        </div>
+
+        <div class="stat-content">
+
+            <h4>Total Appointments</h4>
+
+            <h2>12</h2>
+
+            <p>
+                <i class="fa-solid fa-arrow-trend-up"></i>
+                Since registration
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- Medical Records -->
+
+    <div class="patient-stat-card">
+
+        <div class="stat-icon records-icon">
+            <i class="fa-solid fa-file-medical"></i>
+        </div>
+
+        <div class="stat-content">
+
+            <h4>Medical Records</h4>
+
+            <h2>08</h2>
+
+            <p>
+                <i class="fa-solid fa-folder-open"></i>
+                View History
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!--=========================================
+        UPCOMING APPOINTMENT
+==========================================-->
+
+<section id="upcoming-appointment" class="upcoming-appointment">
+
+    <div class="section-header">
+
+        <div>
+
+            <h2>Upcoming Appointment</h2>
+
+            <p>Your next scheduled hospital visit.</p>
+
+        </div>
+
+        <a href="#" class="view-all">
+
+            View All
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+    <div class="appointment-wrapper">
+
+        <!-- Doctor Card -->
+
+        <div class="doctor-profile-card">
+
+            <img src="dp.jpg" alt="Doctor">
+
+            <h3>Dr. Sarah Mensah</h3>
+
+            <span>Cardiologist</span>
+
+            <div class="doctor-rating">
+
+                ⭐⭐⭐⭐⭐
+
+                <small>(4.9)</small>
+
+            </div>
+
+        </div>
+
+        <!-- Appointment Information -->
+
+        <div class="appointment-details">
+
+            <div class="detail-box">
+
+                <i class="fa-solid fa-calendar-days"></i>
+
+                <div>
+
+                    <h4>Date</h4>
+
+                    <p>21 June 2026</p>
+
+                </div>
+
+            </div>
+
+            <div class="detail-box">
+
+                <i class="fa-solid fa-clock"></i>
+
+                <div>
+
+                    <h4>Time</h4>
+
+                    <p>10:30 AM</p>
+
+                </div>
+
+            </div>
+
+            <div class="detail-box">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <div>
+
+                    <h4>Location</h4>
+
+                    <p>Consulting Room 2</p>
+
+                </div>
+
+            </div>
+
+            <div class="detail-box">
+
+                <i class="fa-solid fa-money-bill-wave"></i>
+
+                <div>
+
+                    <h4>Payment</h4>
+
+                    <span class="paid">Paid</span>
+
+                </div>
+
+            </div>
+
+            <div class="detail-box">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <div>
+
+                    <h4>Status</h4>
+
+                    <span class="confirmed">Confirmed</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="appointment-actions">
+
+        <button class="primary-btn">
+
+            <i class="fa-solid fa-eye"></i>
+
+            View Details
+
+        </button>
+
+        <button class="secondary-btn">
+
+            <i class="fa-solid fa-calendar-plus"></i>
+
+            Reschedule
+
+        </button>
+
+        <button class="danger-btn">
+
+            <i class="fa-solid fa-xmark"></i>
+
+            Cancel Appointment
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!--=========================================
+            QUICK ACTIONS
+==========================================-->
+
+<section class="quick-actions">
+
+    <div class="section-header">
+
+        <div>
+            <h2>Quick Actions</h2>
+            <p>Access the most frequently used services.</p>
+        </div>
+
+    </div>
+
+    <div class="actions-grid">
+
+        <a href="book-appointment.php" class="action-card">
+
+            <div class="action-icon blue">
+
+                <i class="fa-solid fa-calendar-plus"></i>
+
+            </div>
+
+            <h3>Book Appointment</h3>
+
+            <p>Schedule an appointment with a specialist.</p>
+
+        </a>
+
+        <a href="appointments.php" class="action-card">
+
+            <div class="action-icon green">
+
+                <i class="fa-solid fa-calendar-check"></i>
+
+            </div>
+
+            <h3>My Appointments</h3>
+
+            <p>View upcoming and previous appointments.</p>
+
+        </a>
+
+        <a href="medical-history.php" class="action-card">
+
+            <div class="action-icon purple">
+
+                <i class="fa-solid fa-file-medical"></i>
+
+            </div>
+
+            <h3>Medical History</h3>
+
+            <p>View your consultation history.</p>
+
+        </a>
+
+        <a href="profile.php" class="action-card">
+
+            <div class="action-icon orange">
+
+                <i class="fa-solid fa-user"></i>
+
+            </div>
+
+            <h3>My Profile</h3>
+
+            <p>Update your personal information.</p>
+
+        </a>
+
+        <a href="messages.php" class="action-card">
+
+            <div class="action-icon cyan">
+
+                <i class="fa-solid fa-envelope"></i>
+
+            </div>
+
+            <h3>Messages</h3>
+
+            <p>Read notifications from your doctor.</p>
+
+        </a>
+
+        <a href="contact.php" class="action-card">
+
+            <div class="action-icon red">
+
+                <i class="fa-solid fa-phone"></i>
+
+            </div>
+
+            <h3>Contact Hospital</h3>
+
+            <p>Need assistance? Reach us quickly.</p>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!--=========================================
+            RECENT ACTIVITY
+==========================================-->
+
+<section id="activity-section" class="activity-section">
+
+    <div class="section-header">
+
+        <div>
+
+            <h2>Recent Activity</h2>
+
+            <p>Track your latest appointments and account updates.</p>
+
+        </div>
+
+        <a href="#" class="view-all-btn">
+
+            View All
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+
+    <div class="activity-timeline">
+
+        <!-- Activity 1 -->
+
+        <div class="activity-item">
+
+            <div class="activity-icon booked">
+
+                <i class="fa-solid fa-calendar-plus"></i>
+
+            </div>
+
+            <div class="activity-content">
+
+                <h3>Appointment Booked</h3>
+
+                <p>
+                    Your appointment with
+                    <strong>Dr. Sarah Mensah</strong>
+                    has been successfully scheduled.
+                </p>
+
+                <small>Today • 9:45 AM</small>
+
+            </div>
+
+        </div>
+
+        <!-- Activity 2 -->
+
+        <div class="activity-item">
+
+            <div class="activity-icon confirmed">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+            </div>
+
+            <div class="activity-content">
+
+                <h3>Appointment Confirmed</h3>
+
+                <p>
+                    Your appointment has been confirmed by the doctor.
+                </p>
+
+                <small>Yesterday • 3:15 PM</small>
+
+            </div>
+
+        </div>
+
+        <!-- Activity 3 -->
+
+        <div class="activity-item">
+
+            <div class="activity-icon completed">
+
+                <i class="fa-solid fa-user-doctor"></i>
+
+            </div>
+
+            <div class="activity-content">
+
+                <h3>Consultation Completed</h3>
+
+                <p>
+                    Your consultation with
+                    <strong>Dr. Michael Brown</strong>
+                    has been completed.
+                </p>
+
+                <small>16 June • 11:20 AM</small>
+
+            </div>
+
+        </div>
+
+        <!-- Activity 4 -->
+
+        <div class="activity-item">
+
+            <div class="activity-icon notification">
+
+                <i class="fa-solid fa-bell"></i>
+
+            </div>
+
+            <div class="activity-content">
+
+                <h3>Reminder</h3>
+
+                <p>
+                    Don't forget your upcoming appointment tomorrow at 10:30 AM.
+                </p>
+
+                <small>16 June • 8:00 AM</small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!--=========================================
+        HEALTH TIPS & ANNOUNCEMENTS
+==========================================-->
+
+<section id="health-section" class="health-section">
+
+    <div class="section-header">
+
+        <div>
+            <h2>Health Tips & Announcements</h2>
+            <p>Stay informed with wellness tips and important hospital updates.</p>
+        </div>
+
+    </div>
+
+    <div class="health-grid">
+
+        <!-- Health Tip -->
+
+        <div class="health-card">
+
+            <div class="health-icon tip">
+
+                <i class="fa-solid fa-heart-pulse"></i>
+
+            </div>
+
+            <h3>Stay Hydrated</h3>
+
+            <p>
+                Drinking enough water every day helps regulate body temperature,
+                improves circulation, and supports healthy organ function.
+            </p>
+
+            <a href="#">
+                Learn More
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+        <!-- Health Tip -->
+
+        <div class="health-card">
+
+            <div class="health-icon nutrition">
+
+                <i class="fa-solid fa-apple-whole"></i>
+
+            </div>
+
+            <h3>Eat a Balanced Diet</h3>
+
+            <p>
+                Include fruits, vegetables, lean proteins and whole grains in
+                your meals to maintain good health and energy.
+            </p>
+
+            <a href="#">
+                Healthy Eating
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+
+        <div class="health-card">
+
+            <div class="health-icon nutrition">
+
+                <i class="fa-solid fa-dumbbell"></i>
+
+            </div>
+
+            <h3>Regular Exercises</h3>
+
+            <p>
+                Engaging in physical activity for at least 30 minutes a day can
+                improve cardiovascular health, boost mood, and enhance overall well-being.
+            </p>
+
+            <a href="#">
+                Healthy Exercises
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+
+        
+    </div>
+
+</section>
+
+
+<!--=========================================
+            MY PROFILE
+==========================================-->
+
+<section id="profile-section" class="profile-section">
+
+    <div class="section-header">
+
+        <div>
+
+            <h2>My Profile</h2>
+
+            <p>View and update your personal information.</p>
+
+        </div>
+
+    </div>
+
+    <div class="profile-container">
+
+        <!-- LEFT CARD -->
+
+        <div class="profile-card">
+
+            <img src="dp.jpg" alt="Patient">
+
+            <h2>John Doe</h2>
+
+            <span class="patient-tag">
+                Patient ID : PT1021
+            </span>
+
+            <div class="profile-summary">
+
+                <div>
+
+                    <h3>12</h3>
+
+                    <small>Appointments</small>
+
+                </div>
+
+                <div>
+
+                    <h3>8</h3>
+
+                    <small>Medical Records</small>
+
+                </div>
+
+                <div>
+
+                    <h3>2026</h3>
+
+                    <small>Member Since</small>
+
+                </div>
+
+            </div>
+
+            <button class="upload-btn">
+
+                <i class="fa-solid fa-camera"></i>
+
+                Change Photo
+
+            </button>
+
+        </div>
+
+
+        <!-- RIGHT -->
+
+        <div class="profile-form">
+
+            <form>
+
+                <div class="form-grid">
+
+                    <div class="input-group">
+
+                        <label>Full Name</label>
+
+                        <input
+                        type="text"
+                        value="John Doe">
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Email</label>
+
+                        <input
+                        type="email"
+                        value="johndoe@email.com">
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Phone Number</label>
+
+                        <input
+                        type="tel"
+                        value="+233551234567">
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Date of Birth</label>
+
+                        <input
+                        type="date">
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Gender</label>
+
+                        <select>
+
+                            <option>Male</option>
+
+                            <option>Female</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Blood Group</label>
+
+                        <select>
+
+                            <option>A+</option>
+                            <option>A-</option>
+                            <option>B+</option>
+                            <option>B-</option>
+                            <option>AB+</option>
+                            <option>AB-</option>
+                            <option>O+</option>
+                            <option>O-</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Home Address</label>
+
+                    <textarea rows="3"></textarea>
+
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="input-group">
+
+                        <label>Emergency Contact Name</label>
+
+                        <input
+                        type="text"
+                        placeholder="Enter Name">
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Emergency Contact Number</label>
+
+                        <input
+                        type="tel"
+                        placeholder="+233...">
+
+                    </div>
+
+                </div>
+
+                <button class="save-profile">
+
+                    <i class="fa-solid fa-floppy-disk"></i>
+
+                    Save Changes
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+ <div class="footer-bottom">
+      &copy; 2026 MediCare Connect | Designed by Group 27
+    </div>
+
+
+
+</body>
+</html>

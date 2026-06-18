@@ -1,0 +1,1192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediCare Connecct || Doctor Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="logo 2.png"> 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+<div class="website-logo">
+    <img src="logo 2.png" width="150px"> 
+</div> 
+
+<!-- <input type="checkbox" id="sideC" class="input1"> -->
+<div class="menu-bar" id="side">
+<ul>
+DOCTOR DASHBOARD
+</ul>
+</div>
+
+<div class="login-register">
+  <a href="../Login/index.html"><button>Logout</button></a>
+</div>
+</nav>
+
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+  <ul>
+    <li><a href="#">Dashboard</a></li>
+    <li><a href="#appointments-section">Appointment</a></li>
+    <li><a href="#schedule-section">My Schedule</a></li>
+    <li><a href="#patients-section">Patients</a></li>
+    <li><a href="#availability-section">Availability</a></li>
+    <li><a href="#profile-section">Profile</a></li>
+  </ul>
+</div>
+
+
+     <!-- WELCOME BANNER -->
+
+<section class="welcome-banner">
+
+    <div class="welcome-text">
+
+        <span class="welcome-tag">
+            <i class="fa-solid fa-stethoscope"></i>
+            Doctor Dashboard
+        </span>
+
+        <h1>
+            Welcome back,
+            <span>Dr. Sarah Mensah 👋</span>
+        </h1>
+
+        <p>
+            You have <strong>8 appointments</strong> scheduled today.
+            Stay organized, review your upcoming consultations,
+            and provide the best care to your patients.
+        </p>
+
+    </div>
+
+    <div class="welcome-image">
+
+        <img src="homepage.jpg"
+             alt="Doctor Illustration">
+
+    </div>
+
+</section>
+
+
+<!-- ===================================
+        STATISTICS CARDS
+==================================== -->
+
+<section id="stats-section" class="stats-section">
+
+    <div class="stat-card">
+        <div class="stat-icon patients">
+            <i class="fa-solid fa-user-group"></i>
+        </div>
+
+        <div class="stat-info">
+            <h4>Today's Patients</h4>
+            <h2>08</h2>
+            <span class="positive">
+                <i class="fa-solid fa-arrow-trend-up"></i>
+                +12% from yesterday
+            </span>
+        </div>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-icon upcoming">
+            <i class="fa-solid fa-calendar-check"></i>
+        </div>
+
+        <div class="stat-info">
+            <h4>Upcoming Appointments</h4>
+            <h2>14</h2>
+            <span class="neutral">
+                <i class="fa-solid fa-clock"></i>
+                This week
+            </span>
+        </div>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-icon completed">
+            <i class="fa-solid fa-circle-check"></i>
+        </div>
+
+        <div class="stat-info">
+            <h4>Completed Consultations</h4>
+            <h2>156</h2>
+            <span class="positive">
+                <i class="fa-solid fa-check"></i>
+                Great progress
+            </span>
+        </div>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-icon pending">
+            <i class="fa-solid fa-hourglass-half"></i>
+        </div>
+
+        <div class="stat-info">
+            <h4>Pending Requests</h4>
+            <h2>03</h2>
+            <span class="warning">
+                <i class="fa-solid fa-bell"></i>
+                Needs attention
+            </span>
+        </div>
+    </div>
+
+</section>
+
+
+
+<!-- ===================================
+        TODAY'S APPOINTMENTS
+=================================== -->
+
+<section id="appointments-section" class="appointments-section">
+
+    <div class="section-header">
+
+        <div>
+            <h2>Today's Appointments</h2>
+            <p>Manage today's consultations and appointment requests.</p>
+        </div>
+
+        <div class="appointment-actions">
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search patient...">
+            </div>
+
+            <button class="filter-btn">
+                <i class="fa-solid fa-filter"></i>
+                Filter
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Patient</th>
+                    <th>Time</th>
+                    <th>Reason</th>
+                    <th>Status</th>
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+                <tr>
+
+                    <td>
+
+                        <div class="patient">
+
+            <img src="dp.jpg">
+                            <div>
+
+                                <h4>John Doe</h4>
+                                <small>32 Years</small>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>09:00 AM</td>
+
+                    <td>General Consultation</td>
+
+                    <td>
+
+                        <span class="badge pending">
+
+                            Pending
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <button class="btn-view">
+
+                            View
+
+                        </button>
+
+                        <button class="btn-approve">
+
+                            Approve
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="patient">
+
+                            <img src="dp.jpg">
+
+                            <div>
+
+                                <h4>Mary Smith</h4>
+                                <small>26 Years</small>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>10:30 AM</td>
+
+                    <td>Heart Checkup</td>
+
+                    <td>
+
+                        <span class="badge approved">
+
+                            Approved
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <button class="btn-view">
+
+                            View
+
+                        </button>
+
+                        <button class="btn-complete">
+
+                            Complete
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+
+
+                <tr>
+
+                    <td>
+
+                        <div class="patient">
+
+                            <img src="dp.jpg">
+
+                            <div>
+
+                                <h4>Michael Brown</h4>
+                                <small>48 Years</small>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+                    <td>12:00 PM</td>
+
+                    <td>Dental Consultation</td>
+
+                    <td>
+
+                        <span class="badge completed">
+
+                            Completed
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <button class="btn-view">
+
+                            View
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+  
+
+
+<!-- ===========================================
+        UPCOMING APPOINTMENTS
+=========================================== -->
+
+<section id="upcoming-section" class="upcoming-section">
+
+    <div class="section-header">
+
+        <div>
+            <h2>Upcoming Appointments</h2>
+            <p>Your confirmed appointments for the coming days.</p>
+        </div>
+
+        <a href="#" class="view-all-btn">
+            View All
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+    <div class="upcoming-grid">
+
+        <!-- Card 1 -->
+        <div class="appointment-card">
+
+            <div class="appointment-top">
+
+                <img src="images/patient1.jpg" alt="Patient">
+
+                <span class="status confirmed">
+                    Confirmed
+                </span>
+
+            </div>
+
+            <h3>John Doe</h3>
+
+            <p>
+                <i class="fa-solid fa-stethoscope"></i>
+                General Consultation
+            </p>
+
+            <p>
+                <i class="fa-solid fa-calendar-days"></i>
+                20 June 2026
+            </p>
+
+            <p>
+                <i class="fa-solid fa-clock"></i>
+                10:30 AM
+            </p>
+
+            <div class="card-buttons">
+
+                <button class="details-btn">
+                    View Details
+                </button>
+
+                <button class="reschedule-btn">
+                    Reschedule
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Card 2 -->
+
+        <div class="appointment-card">
+
+            <div class="appointment-top">
+
+                <img src="images/patient2.jpg" alt="Patient">
+
+                <span class="status pending-card">
+                    Pending
+                </span>
+
+            </div>
+
+            <h3>Mary Smith</h3>
+
+            <p>
+                <i class="fa-solid fa-heart-pulse"></i>
+                Cardiology Review
+            </p>
+
+            <p>
+                <i class="fa-solid fa-calendar-days"></i>
+                21 June 2026
+            </p>
+
+            <p>
+                <i class="fa-solid fa-clock"></i>
+                9:00 AM
+            </p>
+
+            <div class="card-buttons">
+
+                <button class="details-btn">
+                    View Details
+                </button>
+
+                <button class="approve-btn">
+                    Approve
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Card 3 -->
+
+        <div class="appointment-card">
+
+            <div class="appointment-top">
+
+                <img src="images/patient3.jpg" alt="Patient">
+
+                <span class="status confirmed">
+                    Confirmed
+                </span>
+
+            </div>
+
+            <h3>Michael Brown</h3>
+
+            <p>
+                <i class="fa-solid fa-tooth"></i>
+                Dental Consultation
+            </p>
+
+            <p>
+                <i class="fa-solid fa-calendar-days"></i>
+                22 June 2026
+            </p>
+
+            <p>
+                <i class="fa-solid fa-clock"></i>
+                2:00 PM
+            </p>
+
+            <div class="card-buttons">
+
+                <button class="details-btn">
+                    View Details
+                </button>
+
+                <button class="reschedule-btn">
+                    Reschedule
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==========================================
+            MY SCHEDULE
+=========================================== -->
+
+<section id="schedule-section" class="schedule-section">
+
+    <div class="section-header">
+
+        <div>
+            <h2>Today's Schedule</h2>
+            <p>Your consultations for today.</p>
+        </div>
+
+        <button class="schedule-btn">
+            <i class="fa-solid fa-calendar-plus"></i>
+            Update Schedule
+        </button>
+
+    </div>
+
+    <div class="timeline">
+
+        <!-- Item -->
+
+        <div class="timeline-item">
+
+            <div class="timeline-time">
+
+                <h3>09:00</h3>
+                <span>AM</span>
+
+            </div>
+
+            <div class="timeline-dot"></div>
+
+            <div class="timeline-card">
+
+                <h4>John Doe</h4>
+
+                <p>
+                    <i class="fa-solid fa-heart-pulse"></i>
+                    Cardiology Consultation
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Consulting Room 2
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Item -->
+
+        <div class="timeline-item">
+
+            <div class="timeline-time">
+
+                <h3>10:30</h3>
+                <span>AM</span>
+
+            </div>
+
+            <div class="timeline-dot"></div>
+
+            <div class="timeline-card">
+
+                <h4>Mary Smith</h4>
+
+                <p>
+                    <i class="fa-solid fa-stethoscope"></i>
+                    General Checkup
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Consulting Room 4
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Item -->
+
+        <div class="timeline-item">
+
+            <div class="timeline-time">
+
+                <h3>01:00</h3>
+                <span>PM</span>
+
+            </div>
+
+            <div class="timeline-dot"></div>
+
+            <div class="timeline-card">
+
+                <h4>Michael Brown</h4>
+
+                <p>
+                    <i class="fa-solid fa-tooth"></i>
+                    Dental Consultation
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Dental Unit
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Item -->
+
+        <div class="timeline-item">
+
+            <div class="timeline-time">
+
+                <h3>03:00</h3>
+                <span>PM</span>
+
+            </div>
+
+            <div class="timeline-dot"></div>
+
+            <div class="timeline-card">
+
+                <h4>Team Meeting</h4>
+
+                <p>
+                    <i class="fa-solid fa-users"></i>
+                    Department Meeting
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Conference Hall
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!--=========================================
+            PATIENTS SECTION
+==========================================-->
+
+<section id="patients-section" class="patients-section">
+
+    <div class="section-header">
+
+        <div>
+            <h2>My Patients</h2>
+            <p>Patients assigned to your appointments.</p>
+        </div>
+
+        <div class="patient-controls">
+
+            <div class="search-patient">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                type="text"
+                placeholder="Search patient...">
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="patients-grid">
+
+        <!-- Patient -->
+
+        <div class="patient-card">
+
+            <img src="images/patient1.jpg">
+
+            <h3>John Doe</h3>
+
+            <span class="patient-id">
+
+                Patient ID: #PT1021
+
+            </span>
+
+            <div class="patient-info">
+
+                <p>
+
+                    <i class="fa-solid fa-cake-candles"></i>
+
+                    32 Years
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-venus-mars"></i>
+
+                    Male
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    +233 55 123 4567
+
+                </p>
+
+            </div>
+
+            <button>
+
+                View Profile
+
+            </button>
+
+        </div>
+
+
+
+        <div class="patient-card">
+
+            <img src="images/patient2.jpg">
+
+            <h3>Mary Smith</h3>
+
+            <span class="patient-id">
+
+                Patient ID: #PT1030
+
+            </span>
+
+            <div class="patient-info">
+
+                <p>
+
+                    <i class="fa-solid fa-cake-candles"></i>
+
+                    27 Years
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-venus"></i>
+
+                    Female
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    +233 24 987 6543
+
+                </p>
+
+            </div>
+
+            <button>
+
+                View Profile
+
+            </button>
+
+        </div>
+
+
+
+        <div class="patient-card">
+
+            <img src="images/patient3.jpg">
+
+            <h3>Michael Brown</h3>
+
+            <span class="patient-id">
+
+                Patient ID: #PT1055
+
+            </span>
+
+            <div class="patient-info">
+
+                <p>
+
+                    <i class="fa-solid fa-cake-candles"></i>
+
+                    45 Years
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-mars"></i>
+
+                    Male
+
+                </p>
+
+                <p>
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    +233 50 111 2233
+
+                </p>
+
+            </div>
+
+            <button>
+
+                View Profile
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!--=========================================
+            DOCTOR AVAILABILITY
+==========================================-->
+
+<section id="availability-section" class="availability-section">
+
+    <div class="section-header">
+        <div>
+            <h2>Availability Schedule</h2>
+            <p>Manage your working days and consultation hours.</p>
+        </div>
+
+        <button class="save-btn">
+            <i class="fa-solid fa-floppy-disk"></i>
+            Save Changes
+        </button>
+    </div>
+
+    <div class="availability-table">
+
+        <!-- Monday -->
+        <div class="day-card">
+
+            <div class="day-name">
+                <h3>Monday</h3>
+            </div>
+
+            <label class="switch">
+                <input type="checkbox" checked>
+                <span class="slider"></span>
+            </label>
+
+            <div class="time-inputs">
+
+                <div>
+                    <label>From</label>
+                    <input type="time" value="08:00">
+                </div>
+
+                <div>
+                    <label>To</label>
+                    <input type="time" value="17:00">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Tuesday -->
+
+        <div class="day-card">
+
+            <div class="day-name">
+                <h3>Tuesday</h3>
+            </div>
+
+            <label class="switch">
+                <input type="checkbox" checked>
+                <span class="slider"></span>
+            </label>
+
+            <div class="time-inputs">
+
+                <div>
+                    <label>From</label>
+                    <input type="time" value="08:00">
+                </div>
+
+                <div>
+                    <label>To</label>
+                    <input type="time" value="17:00">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Wednesday -->
+
+        <div class="day-card">
+
+            <div class="day-name">
+                <h3>Wednesday</h3>
+            </div>
+
+            <label class="switch">
+                <input type="checkbox" checked>
+                <span class="slider"></span>
+            </label>
+
+            <div class="time-inputs">
+
+                <div>
+                    <label>From</label>
+                    <input type="time" value="08:00">
+                </div>
+
+                <div>
+                    <label>To</label>
+                    <input type="time" value="17:00">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Thursday -->
+
+        <div class="day-card">
+
+            <div class="day-name">
+                <h3>Thursday</h3>
+            </div>
+
+            <label class="switch">
+                <input type="checkbox">
+                <span class="slider"></span>
+            </label>
+
+            <div class="time-inputs">
+
+                <div>
+                    <label>From</label>
+                    <input type="time">
+                </div>
+
+                <div>
+                    <label>To</label>
+                    <input type="time">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Friday -->
+
+        <div class="day-card">
+
+            <div class="day-name">
+                <h3>Friday</h3>
+            </div>
+
+            <label class="switch">
+                <input type="checkbox" checked>
+                <span class="slider"></span>
+            </label>
+
+            <div class="time-inputs">
+
+                <div>
+                    <label>From</label>
+                    <input type="time" value="08:00">
+                </div>
+
+                <div>
+                    <label>To</label>
+                    <input type="time" value="15:00">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!--=========================================
+            DOCTOR PROFILE
+==========================================-->
+
+<section id="profile-section" class="profile-section">
+
+    <div class="section-header">
+
+        <div>
+            <h2>My Profile</h2>
+            <p>View and update your personal information.</p>
+        </div>
+
+    </div>
+
+    <div class="profile-container">
+
+        <!-- Left Card -->
+
+        <div class="profile-card">
+
+            <img src="dp.jpg" alt="Doctor">
+
+            <h2>Dr. Sarah Mensah</h2>
+
+            <span>Cardiologist</span>
+
+            <div class="profile-stats">
+
+                <div>
+                    <h3>10+</h3>
+                    <small>Years</small>
+                </div>
+
+                <div>
+                    <h3>520</h3>
+                    <small>Patients</small>
+                </div>
+
+                <div>
+                    <h3>4.9★</h3>
+                    <small>Rating</small>
+                </div>
+
+            </div>
+
+            <button class="upload-btn">
+
+                <i class="fa-solid fa-camera"></i>
+
+                Change Photo
+
+            </button>
+
+        </div>
+
+        <!-- Right -->
+
+        <div class="profile-form">
+
+            <form>
+
+                <div class="form-grid">
+
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <input type="text"
+                        value="Dr. Sarah Mensah">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email"
+                        value="doctor@email.com">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Phone Number</label>
+                        <input type="tel"
+                        value="+233551234567">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Gender</label>
+
+                        <select>
+
+                            <option>Female</option>
+                            <option>Male</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Date of Birth</label>
+
+                        <input type="date">
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Specialization</label>
+
+                        <input type="text"
+                        value="Cardiologist">
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Medical License</label>
+
+                        <input type="text"
+                        value="MED-203498">
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Consultation Fee (GHS)</label>
+
+                        <input type="number"
+                        value="250">
+
+                    </div>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Professional Biography</label>
+
+                    <textarea rows="6">
+
+Experienced Cardiologist passionate about preventive healthcare and quality patient care.
+
+                    </textarea>
+
+                </div>
+
+                <button class="save-profile">
+
+                    <i class="fa-solid fa-floppy-disk"></i>
+
+                    Save Changes
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+ <div class="footer-bottom">
+      &copy; 2026 MediCare Connect | Designed by Group 27
+    </div>
+
+  
+</body>
+</html>
